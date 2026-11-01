@@ -215,5 +215,215 @@
     "A": "Dubarry szelet, jázminrizs",
     "B": "Hortobágyi húsos palacsinta",
     "V": "Csemege szalámi, mini margarin, kocka sajt, zöldség, kifli"
+  },
+  "2026.11.05.": {
+    "R": "Citromos tea, füstölt kolbász, vaj, sajt, zöldség",
+    "L": "Csontleves, eperlevél tészta",
+    "B": "Lencsefőzelék, főtt virsli",
+    "A": "Csirke paprikás, galuska, savanyúság",
+    "V": "Csemege szalámi, mini margarin, lapka sajt, tk. kifli"
+  },
+  "2026.11.06.": {
+    "R": "Citromos tea, parasztos tojásrántotta",
+    "L": "Jókai bableves",
+    "B": "Carbonara spagetti",
+    "A": "Mákos guba, vaníliaöntet",
+    "V": "Csirkemell sonka, mini margarin, cikk sajt, gyümölcs, zsemle"
+  },
+  "2026.11.07.": {
+    "R": "Citromos tea, prágai sonka, vaj, sajt, zöldség",
+    "L": "Tarhonya leves",
+    "A": "Grill csirke, tejfölös uborkasaláta",
+    "B": "Grill csirke, tejfölös uborkasaláta",
+    "V": "Paprikás szalámi, mini margarin, sajt, zöldség, császárzsemle"
+  },
+  "2026.11.08.": {
+    "R": "Hideg ellátás",
+    "L": "Hideg ellátás",
+    "A": "Hideg ellátás",
+    "B": "Hideg ellátás",
+    "V": "Hideg ellátás"
+  },
+  "2026.11.09.": {
+    "R": "Citromos tea, lecsós csirkemáj",
+    "L": "Sárgaborsó krémleves pirított bacon chipssel",
+    "B": "Pacalpörkölt, főtt burgonya",
+    "A": "Kecskeméti aprópecsenye, jázmin rizs",
+    "V": "Sajtos párizsi, vaj, kocka sajt, zöldség, tk. kifli"
+  },
+  "2026.11.10.": {
+    "R": "Citromos tea, sült debreceni, ketchup, mustár",
+    "L": "Magyaros gombaleves",
+    "B": "Rakott karfiol",
+    "A": "Cigány pecsenye, sült burgonya, saláta",
+    "V": "Olasz felvágott, sajtkrém, zöldség, zsemle"
+  },
+  "2026.11.11.": {
+    "R": "Citromos tea, téliszalámi, sajt, vaj, zöldség",
+    "L": "Májgaluska leves",
+    "B": "Tökfőzelék, fasírt",
+    "A": "Olaszos mozzarellás csirkemell, fűszeres bulgur",
+    "V": "Paprikás szalámi, mini margarin, kocka sajt, zöldség, rozsos zsemle"
+  },
+  "2026.11.12.": {
+    "R": "Citromos tea, hot-dog, mustár, ketchup",
+    "L": "Erdeigyümölcs leves",
+    "A": "Szezámmagos bundában rántott csirkemell, burgonyapüré",
+    "B": "Cézár saláta",
+    "V": "Zala felvágott, cikksajt, gyümölcs, korpás kifli"
+  },
+  "2026.11.13.": {
+    "R": "Kakaó, kalács, vaj, méz, jam",
+    "L": "Halászlé",
+    "B": "Aranygaluska, vaníliasodó",
+    "A": "Túrós csusza",
+    "V": "Tonhalkrém, mini vaj, zöldség, kenyér"
+  },
+  "2026.11.14.": {
+    "R": "Citromos tea, hamburger",
+    "L": "Frankfurti leves",
+    "A": "Paradicsomos húsgombóc",
+    "B": "Paradicsomos húsgombóc",
+    "V": "Tavaszi felvágott, mini margarin, kocka sajt, rozsos párna, gyümölcs"
+  },
+  "2026.11.15.": {
+    "R": "Hideg ellátás",
+    "L": "Hideg ellátás",
+    "A": "Hideg ellátás",
+    "B": "Hideg ellátás",
+    "V": "Hideg ellátás"
+  },
+  "2026.11.16.": {
+    "R": "Citromos tea, csirkemell sonka, körözött, zöldség",
+    "L": "Zöldborsó leves",
+    "B": "Rántott sajt, rántott gomba, jázminrizs, tartár mártás",
+    "A": "Burgundi marharagu, rösztiburgonya",
+    "V": "Pástétom, zöldség, tk. kifli"
+  },
+  "2026.11.17.": {
+    "R": "Citromos tea, sült császár, főtt tojás, zöldség",
+    "L": "Brokkoli krémleves",
+    "A": "Milánói sertésborda",
+    "B": "Mézes-mustáros csirkemell roston, görögsaláta",
+    "V": "Paprikás szalámi, mini margarin, kocka sajt, zöldség, rozsos zsemle"
+  },
+  "2026.11.18.": {
+    "R": "Citromos tea, májkrém, tömlős sajtkrém, zöldség",
+    "L": "Tejfölös zöldbableves",
+    "B": "Bakonyi sertés, galuska",
+    "A": "Fokhagymás pulykacomb, rizi-bizi",
+    "V": "Csemege szalámi, mini margarin, lapka sajt, tk. kifli"
+  },
+  "2026.11.19.": {
+    "R": "Citromos tea, disznósajt, főtt tojás, zöldség",
+    "L": "Tyúkhús leves",
+    "A": "Tejfölös fokhagymás halfilé, petrezselymes főttburgonya",
+    "B": "Sóskafőzelék, tükörtojás",
+    "V": "Tavaszi felvágott, mini margarin, kocka sajt, sokmagvas zsemle, gyümölcs"
+  },
+  "2026.11.20.": {
+    "R": "Citromos tea, bundás kenyér, reszelt sajt",
+    "L": "Korhely leves",
+    "B": "Almás rétes, vaníliaöntet",
+    "A": "Tejszínes-erdei gombás csirkemell, főtt tészta, saláta",
+    "V": "Felvágott, cikksajt, gyümölcs, kifli"
+  },
+  "2026.11.21.": {
+    "R": "Citromos tea, grill kolbász, mustár, ketchup, zöldség",
+    "L": "Tojás leves",
+    "A": "Töltött dagadó, sültburgonya",
+    "B": "Töltött dagadó, sültburgonya",
+    "V": "Paprikás szalámi, mini margarin, lapka sajt, üdítő, kornspitz kifli"
+  },
+  "2026.11.22.": {
+    "R": "Hideg ellátás",
+    "L": "Hideg ellátás",
+    "A": "Hideg ellátás",
+    "B": "Hideg ellátás",
+    "V": "Hideg ellátás"
+  },
+  "2026.11.23.": {
+    "R": "Citromos tea, sajtos párizsi, sajt, vaj, zöldség",
+    "L": "Hagymakrémleves",
+    "B": "Zöldborsófőzelék, grill kolbász",
+    "A": "Bácskai rizseshús, savanyúság",
+    "V": "Felvágott, cikksajt, gyümölcs, kifli"
+  },
+  "2026.11.24.": {
+    "R": "Citromos tea, sonkás rántotta, sajttal",
+    "L": "Gölödin leves",
+    "A": "Borsmártásos szűzérme, burgonyakrokett",
+    "B": "Roston sült csirkemell, waldorf-saláta",
+    "V": "Csemege szalámi, mini margarin, lapka sajt, tk. kifli"
+  },
+  "2026.11.25.": {
+    "R": "Citromos tea, orosz hússaláta",
+    "L": "Bazsalikomos paradicsomleves",
+    "A": "Rántott csirkecomb, rizi-bizi, saláta",
+    "B": "Ráchal",
+    "V": "Paprikás szalámi, mini margarin, lapka sajt, üdítő, zsemle"
+  },
+  "2026.11.26.": {
+    "R": "Citromos tea, paprikás szalámi, vaj, sajt, zöldség",
+    "L": "Toszkán zöldségleves",
+    "A": "Sólet, füstölt tarja, főtt tojás",
+    "B": "Barbecue sertésoldalas, amerikai káposztasaláta",
+    "V": "Sajtos párizsi, vaj, kocka sajt, zöldség, tk. kifli"
+  },
+  "2026.11.27.": {
+    "R": "Citromos tea, lecsós virsli",
+    "L": "Bogrács gulyás",
+    "A": "Vargabéles, vanília sodó",
+    "B": "Grill sajt, bazsalikomos rizottó",
+    "V": "Tavaszi felvágott, mini margarin, kocka sajt, gyümölcs, sokmagvas zsemle"
+  },
+  "2026.11.28.": {
+    "R": "Citromos tea, főtt füstölt tarja, főtt tojás, zöldség",
+    "L": "Orja leves",
+    "A": "Disznótoros, hagymás tört burgonya, káposztasaláta",
+    "B": "Disznótoros, hagymás tört burgonya, káposztasaláta",
+    "V": "Sonka, mini margarin, sajt, gyümölcs, tk. kifli"
+  },
+  "2026.11.29.": {
+    "R": "Hideg ellátás",
+    "L": "Hideg ellátás",
+    "A": "Hideg ellátás",
+    "B": "Hideg ellátás",
+    "V": "Hideg ellátás"
+  },
+  "2026.11.30.": {
+    "R": "Citromos tea, angol szalonna, vaj, sajt, zöldség",
+    "L": "Négysajt leves",
+    "A": "Temesvári sertésragu, orsó tészta",
+    "B": "Vadas marha, zsemlegombóc",
+    "V": "Felvágott, cikksajt, gyümölcs, kifli"
+  },
+  "2026.12.01.": {
+    "R": "Citromos tea, bundás kenyér, reszelt sajt",
+    "L": "Kolbászos burgonyaleves",
+    "A": "Roston sült csirkemell, majonézes céklasaláta",
+    "B": "Kelkáposzta főzelék, stefánia vagdalt",
+    "V": "Marhapárizsi, mini margarin, kocka sajt, gyümölcs, zsemle"
+  },
+  "2026.12.02.": {
+    "R": "Citromos tea, vegyes pástétom, zöldség",
+    "L": "Karalábé leves",
+    "A": "Sült kacsacomb, szilvás párolt káposzta, tört burgonya",
+    "B": "Bolognai spagetti",
+    "V": "Csemege szalámi, mini margarin, lapka sajt, tk. kifli"
+  },
+  "2026.12.03.": {
+    "R": "Citromos tea, kenőmájas, vaj, zöldség, magvas kifli",
+    "L": "Currys zöldségleves",
+    "A": "Avar szelet, jázmin rizs, savanyúság",
+    "B": "Rántott camembert, sült burgonya, áfonya öntet",
+    "V": "Tavaszi felvágott, mini margarin, kocka sajt, magvas zsemle"
+  },
+  "2026.12.04.": {
+    "R": "Citromos tea, melegszendvics, zöldség",
+    "L": "Tárkonyos raguleves",
+    "A": "Krumplis tészta",
+    "B": "Tejespite, baracklekvár",
+    "V": "Paprikás szalámi, cikksajt, gyümölcs, tk. kifli"
   }
 }
